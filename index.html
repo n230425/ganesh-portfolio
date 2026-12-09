@@ -1,139 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="stylesheet" href="MY2.css">
-  <script src="MY3.js" defer></script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="The portfolio of I Ganesh.">
   <title>I Ganesh | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+  <link rel="stylesheet" href="p2.css">
+  <script src="p3.js" defer></script>
 </head>
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="logo" href="#home">I<span>G</span>.</a>
+      <a class="logo" href="#home" aria-label="I Ganesh — Home">
+        <span class="logo-monogram">IG</span>
+        <span class="logo-name">I GANESH</span>
+      </a>
 
       <button class="menu-toggle" type="button" aria-label="Open navigation menu"
         aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
       <ul class="nav-links" id="nav-links">
-        <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a class="nav-contact" href="#contact">Contact</a></li>
+        <li><a class="contact-link" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
     <section class="hero container" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot"></span> Welcome to my portfolio</p>
-        <h1>Hi, I’m <span>I Ganesh</span>.</h1>
-        <h2>I’m learning to build for the web.</h2>
+      <div class="hero-text">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hello, I’m<br><span>I Ganesh.</span></h1>
         <p class="hero-description">
-          I enjoy exploring ideas and turning them into simple, useful digital experiences.
-          This is where I share a little about myself and the work I create.
+          I’m a student and aspiring web developer interested in technology,
+          design, and creating useful things for the web.
         </p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projects">View my work <span aria-hidden="true">↗</span></a>
-          <a class="button button-secondary" href="#contact">Get in touch</a>
+
+        <div class="hero-buttons">
+          <a class="button button-dark" href="#about">More about me</a>
+          <a class="button button-outline" href="#contact">Contact me</a>
         </div>
       </div>
 
-      <div class="hero-art" aria-label="Decorative initials illustration">
-        <div class="sun"></div>
-        <div class="art-card">
-          <span class="art-label">HELLO, WORLD!</span>
-          <strong>IG</strong>
-          <span class="art-caption">Curious mind. Creative work.</span>
-        </div>
-        <span class="spark spark-one" aria-hidden="true">✳</span>
-        <span class="spark spark-two" aria-hidden="true">✦</span>
+      <div class="hero-photo-wrap">
+        <div class="photo-decoration"></div>
+        <img
+          class="profile-photo"
+          src="ganesh-photo"
+          alt="Portrait of I Ganesh"
+        >
+        <p class="photo-caption">STUDENT · WEB DEVELOPER</p>
       </div>
     </section>
 
     <section class="section about-section" id="about">
-      <div class="container about-grid">
-        <div>
-          <p class="eyebrow">A little about me</p>
-          <h2 class="section-title">Making the web<br>feel a little more <span>human.</span></h2>
-        </div>
-        <div class="about-copy">
-          <p>
-            Hello! I’m I Ganesh. I’m interested in technology, design, and learning how
-            websites are made. I’m currently building my skills one project at a time.
-          </p>
-          <p>
-            I believe good work starts with curiosity, grows through practice, and gets
-            better with feedback. Take a look around and see what I’m working on.
-          </p>
-          <a class="text-link" href="#contact">Let’s connect <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="section container" id="skills">
-      <p class="eyebrow">What I’m learning</p>
-      <h2 class="section-title">My <span>skills</span></h2>
-      <div class="skills-grid">
-        <article class="skill-card">
-          <span class="skill-number">01</span>
-          <h3>HTML</h3>
-          <p>Building clear, well-structured pages for the web.</p>
-        </article>
-        <article class="skill-card">
-          <span class="skill-number">02</span>
-          <h3>CSS</h3>
-          <p>Styling responsive layouts with color, spacing, and care.</p>
-        </article>
-        <article class="skill-card">
-          <span class="skill-number">03</span>
-          <h3>JavaScript</h3>
-          <p>Adding useful interactions and behavior to websites.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section projects-section" id="projects">
       <div class="container">
-        <p class="eyebrow">A few things I’m working on</p>
-        <h2 class="section-title">Featured <span>projects</span></h2>
-        <div class="projects-grid">
-          <article class="project-card project-yellow">
-            <div class="project-art" aria-hidden="true">01</div>
-            <div class="project-info">
-              <p class="project-type">WEB DESIGN</p>
-              <h3>My first project</h3>
-              <p>A space for a project description. Update this with something you’ve built.</p>
-            </div>
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2 class="section-heading">A little <span>about me</span></h2>
+
+        <div class="about-card">
+          <p>
+            Hello! I’m I Ganesh. I enjoy learning about computers and how websites
+            are designed and built. I’m currently developing my skills in HTML,
+            CSS, and JavaScript.
+          </p>
+          <p>
+            I like learning through practice, trying new ideas, and improving
+            step by step. My goal is to keep growing as a developer and create
+            websites that are clear and easy to use.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="education">
+      <p class="eyebrow">MY LEARNING JOURNEY</p>
+      <h2 class="section-heading">My <span>education</span></h2>
+
+      <div class="education-card">
+        <div class="education-marker" aria-hidden="true"></div>
+        <div>
+          <p class="education-date">2023–2025</p>
+          <h3>PUC</h3>
+          <p class="education-place">RGUKT Nuzvid</p>
+          <p class="education-description">
+            PUC (Pre-University Course) is typically a two-year education stage
+            in India, bridging secondary school and undergraduate studies.
+          </p>
+
+          <p class="education-date">2025–2027</p>
+          <h3>Engineering, 2nd Year — CSE Department</h3>
+          <p class="education-place">RGUKT Nuzvid</p>
+          <p class="education-description">
+            Computer science is the study of computation, algorithms,
+            information, and systems for solving problems with computers.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <p class="eyebrow">WHAT I’M LEARNING</p>
+        <h2 class="section-heading">My <span>skills</span></h2>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <span class="skill-index">01</span>
+            <h3>HTML</h3>
+            <p>Creating structured content and the building blocks of web pages.</p>
           </article>
-          <article class="project-card project-green">
-            <div class="project-art" aria-hidden="true">02</div>
-            <div class="project-info">
-              <p class="project-type">CREATIVE PROJECT</p>
-              <h3>Another idea</h3>
-              <p>Share what you learned, what tools you used, and what you’d improve next.</p>
-            </div>
+
+          <article class="skill-card">
+            <span class="skill-index">02</span>
+            <h3>CSS</h3>
+            <p>Styling pages, building layouts, and making websites responsive.</p>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-index">03</span>
+            <h3>JavaScript</h3>
+            <p>Learning to add interaction and dynamic features to websites.</p>
           </article>
         </div>
-        <p class="projects-note">These are starter examples—replace them with your own projects.</p>
       </div>
     </section>
 
     <section class="section contact-section" id="contact">
-      <div class="container contact-content">
-        <p class="eyebrow">Have a question or idea?</p>
-        <h2 class="section-title">Let’s make something<br><span>good together.</span></h2>
-        <p>I’d be happy to hear from you.</p>
-        <!-- Replace the email address with your own. -->
-        <a class="button button-primary" href="n230425@rguktn.ac.in.com">
-          Email me <span aria-hidden="true">↗</span>
+      <div class="container contact-box">
+        <p class="eyebrow">LET’S CONNECT</p>
+        <h2 class="section-heading">Have an idea?<br><span>Get in touch.</span></h2>
+        <p>You can reach me by email.</p>
+        <a class="button button-light" href="mailto:n230425@rguktn.ac.in">
+          n230425@rguktn.ac.in
         </a>
       </div>
     </section>
@@ -141,9 +146,12 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <a class="logo" href="#home">I<span>G</span>.</a>
-      <p>Designed and built by I Ganesh · <span id="year"></span></p>
-      <a href="#home" class="back-to-top">Back to top ↑</a>
+      <a class="logo" href="#home" aria-label="I Ganesh — Home">
+        <span class="logo-monogram">IG</span>
+        <span class="logo-name">I GANESH</span>
+      </a>
+      <p>© <span id="year"></span> I Ganesh</p>
+      <a class="back-to-top" href="#home">Back to top ↑</a>
     </div>
   </footer>
 </body>
